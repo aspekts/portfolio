@@ -22,7 +22,7 @@ export default function Home() {
             <h1>Marcus <br />Kamuntu</h1>
             <p className="role">Software engineer and founder. I collect music and make things.</p>
             <p className="intro">
-              Right now I&apos;m building Sendix, which helps SEND teams turn vague support plans into specific ones.
+              Right now I&apos;m building Sendix, which shows schools whether each child&apos;s support is working, before the review.
               Everything else about me is on this dial.
             </p>
             <p className="hint">
