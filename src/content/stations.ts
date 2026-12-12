@@ -24,8 +24,8 @@ export const stations: Station[] = [
   },
   {
     id: 'sendix', freq: 89.3, ps: 'SENDIX', name: 'Sendix', format: 'The Morning Bulletin',
-    rt: ['WHAT THE PLAN PROMISES', 'DELIVERED', 'SENDIX SUGGESTS YOU DECIDE'],
-    body: "My company. What the plan promises, delivered. Sendix checks SEND and ASN support plans in England and Scotland for vague wording, suggests specific replacements for EHCPs and IEPs from evidence already in the file, and tracks whether the provision actually gets delivered. Sendix suggests, you decide: nothing goes into a plan until a person has signed it off. Backed by £22.5k in non-dilutive funding, including Scottish EDGE's Young EDGE award and three awards at Dundee's Venture 2026.",
+    rt: ['IS THE SUPPORT WORKING', 'READY BEFORE THE REVIEW', 'STAFF DECIDE EVERY STATUS'],
+    body: "My company. Sendix is review preparation software for schools: it shows whether each child's support is working before the review. It reads the reports, tracking and notes a school already keeps, maps them to every outcome in the plan, from EHC plans to IEPs and Child's Plans, and suggests a status with the page behind it. Staff decide every status, and the paperwork is ready before the meeting. Backed by £22.5k in non-dilutive funding, including Scottish EDGE's Young EDGE award and three awards through Dundee's Venture 2026, and a finalist for Ethnic Minority Startup of the Year at the Scottish Ethnic Minority Talent Awards 2026.",
     link: { label: 'sendix.ai', href: 'https://sendix.ai' },
   },
   {
